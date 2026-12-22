@@ -1,6 +1,6 @@
 # Agent notes: white_river_fim_compare
 
-Public GitHub. MIT on this snapshot. Geography is USGS 03351000 Nora on HUC-8 05120201. Siblings https://github.com/martialsystems/indiana_flood_completion and https://github.com/martialsystems/white_river_stage_inundation are frozen. Do not edit them. Do not recompute HAND. Do not add a second HUC, a third model, or a water-treatment overlay.
+Public GitHub. MITNC-1.0 on this snapshot. Geography is USGS 03351000 Nora on HUC-8 05120201. Siblings https://github.com/martialsystems/indiana_flood_completion and https://github.com/martialsystems/white_river_stage_inundation are frozen. Do not edit them. Do not recompute HAND. Do not add a second HUC, a third model, or a water-treatment overlay.
 
 ## Product
 
